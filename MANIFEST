@@ -23,4 +23,5 @@ t/08incompletestringRT44700.t
 t/09floatindexRT42029.t
 t/10undef.t
 t/11prefer.t
+t/12bounds.t
 t/PHP-Serialization-XS.t
